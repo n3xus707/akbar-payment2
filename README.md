@@ -1,1 +1,0 @@
-# akbar-payment2
